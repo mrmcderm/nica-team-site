@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" role="img" aria-labelledby="title description">
+  <title id="title">Mountain biking team banner placeholder</title>
+  <desc id="description">Layered blue and purple hills beneath a bright sky</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b8d9ec"/>
+      <stop offset="1" stop-color="#7bafd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="600" fill="url(#sky)"/>
+  <path d="M0 430 280 210l190 150 270-250 250 270 230-180 380 260v140H0Z" fill="#3a5dae" opacity=".82"/>
+  <path d="M0 500 300 340l260 130 300-220 280 190 220-110 240 150v120H0Z" fill="#7566a0"/>
+  <path d="M0 540c270-80 480-80 740 0s520 70 860-20v80H0Z" fill="#24263a"/>
+  <circle cx="1320" cy="125" r="54" fill="#fff" opacity=".8"/>
+</svg>

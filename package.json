@@ -1,0 +1,19 @@
+{
+  "name": "nica-team-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static youth mountain biking team information site",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "dompurify": "3.4.12",
+    "fullcalendar": "6.1.19",
+    "marked": "18.0.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.2",
+    "@playwright/test": "1.61.1"
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Field practice location placeholder</title>
+  <rect width="1200" height="900" fill="#dceafa"/>
+  <rect x="120" y="120" width="960" height="660" rx="36" fill="#7bafd4"/>
+  <path d="M180 450h840M600 180v540" stroke="#fff" stroke-width="18" stroke-dasharray="34 24"/>
+  <circle cx="600" cy="450" r="100" fill="none" stroke="#fff" stroke-width="18"/>
+  <path d="M760 280c-80 0-145 65-145 145 0 118 145 250 145 250s145-132 145-250c0-80-65-145-145-145Z" fill="#7566a0"/>
+  <circle cx="760" cy="425" r="48" fill="#fff"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title">
+  <title id="title">Bike skills practice placeholder</title>
+  <rect width="1600" height="900" fill="#dfeaf4"/>
+  <path d="M0 610c330-120 550-40 770 30 260 80 470 30 830-100v360H0Z" fill="#7bafd4"/>
+  <g fill="none" stroke="#3a5dae" stroke-width="30">
+    <circle cx="560" cy="590" r="100"/><circle cx="900" cy="590" r="100"/>
+    <path d="m560 590 155-210 185 210-140-255H635l80 45"/>
+  </g>
+  <circle cx="725" cy="255" r="52" fill="#7566a0"/>
+  <g fill="#7566a0"><path d="m250 700 60-140 60 140Z"/><path d="m1150 700 60-140 60 140Z"/></g>
+</svg>

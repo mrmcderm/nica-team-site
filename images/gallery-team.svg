@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title">
+  <title id="title">Team gathering placeholder</title>
+  <rect width="1600" height="900" fill="#b8d9ec"/>
+  <circle cx="1270" cy="150" r="72" fill="#fff" opacity=".8"/>
+  <path d="M0 570 280 280l240 240 250-350 280 340 260-260 290 310v340H0Z" fill="#7566a0"/>
+  <g fill="#24263a">
+    <circle cx="450" cy="560" r="60"/><path d="M350 820V660c0-75 200-75 200 0v160Z"/>
+    <circle cx="700" cy="530" r="60"/><path d="M600 820V630c0-75 200-75 200 0v190Z"/>
+    <circle cx="950" cy="560" r="60"/><path d="M850 820V660c0-75 200-75 200 0v160Z"/>
+    <circle cx="1200" cy="530" r="60"/><path d="M1100 820V630c0-75 200-75 200 0v190Z"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title">
+  <title id="title">Riders on a wooded trail placeholder</title>
+  <rect width="1600" height="900" fill="#b8d9ec"/>
+  <path d="M0 510 280 210l220 230 270-330 260 340 250-250 320 320v380H0Z" fill="#3a5dae"/>
+  <path d="M610 900c70-300 220-410 520-520-160 170-220 330-180 520Z" fill="#e9d9b7"/>
+  <g fill="none" stroke="#24263a" stroke-width="28">
+    <circle cx="845" cy="592" r="82"/><circle cx="1110" cy="592" r="82"/>
+    <path d="m845 592 115-150 150 150-105-190H905l55 40"/>
+  </g>
+  <circle cx="955" cy="348" r="43" fill="#7566a0"/>
+</svg>

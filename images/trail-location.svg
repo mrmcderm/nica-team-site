@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title">
+  <title id="title">Trail practice location placeholder</title>
+  <rect width="1200" height="900" fill="#dceafa"/>
+  <g fill="#3a5dae" opacity=".85">
+    <circle cx="230" cy="230" r="150"/><circle cx="490" cy="190" r="135"/><circle cx="840" cy="235" r="175"/><circle cx="1040" cy="180" r="115"/>
+  </g>
+  <path d="M0 680c240-130 380-70 540 10 190 95 350 100 660-45v255H0Z" fill="#7566a0"/>
+  <path d="M420 900c-50-250 90-420 390-610-150 200-170 390-70 610Z" fill="#eadab8"/>
+  <path d="M770 210c-80 0-145 65-145 145 0 118 145 250 145 250s145-132 145-250c0-80-65-145-145-145Z" fill="#3a5dae"/>
+  <circle cx="770" cy="355" r="48" fill="#fff"/>
+</svg>
